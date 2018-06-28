@@ -7,8 +7,8 @@
 * EXPOSE “port number”
 * COPY ${JAR_FILE} “service”.jar
 * ENTRYPOINT ["java","-jar","/’service’.jar"]
-* Add to the following to ../docker-compose.yml:
-* “service”:
+* Add to the following to ../docker-compose.yml
+* service:
 *     image: "calibrate-service-name”:latest
 *     ports:
 *     - “port number:port number”
