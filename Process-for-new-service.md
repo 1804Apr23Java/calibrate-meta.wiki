@@ -15,6 +15,7 @@
 *     environment:
 *     - CONFIG_HOME=http://config:8888
 *     - EUREKA_HOME=http://eureka:8761/eureka
+*     - HOSTNAME=ec2-35-171-24-66.compute-1.amazonaws.com
 * Construct pipeline based on an existing service:
 * Update “BRANCH” environment variable
 * Update github repository url
