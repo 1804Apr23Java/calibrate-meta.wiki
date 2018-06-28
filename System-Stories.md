@@ -1,5 +1,4 @@
 ## Stories
-System Stories:
 Each service should be deployable inside a Docker Swarm container.
 Repositories should be pulled with Jenkins and deploy on the EC2 continuously.
 Angular static content should be continuously deployed to a container.
