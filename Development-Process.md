@@ -1,2 +1,2 @@
-## Continuous Integration/Continuous Deployment (CI/CD)## 
+## Continuous Integration/Continuous Deployment (CI/CD)
 
