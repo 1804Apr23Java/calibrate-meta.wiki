@@ -4,6 +4,6 @@
 
 The client-side of Caliberate consists of Angular 6 single-page application.
 
-![](https://imgur.com/qH3kNuB)
+![](https://i.imgur.com/qH3kNuB.png)
 
 © 2018 Revature. All rights reserved.
