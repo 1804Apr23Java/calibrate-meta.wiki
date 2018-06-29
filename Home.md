@@ -10,6 +10,8 @@ What is Calibrate?
 
 [System Stories](https://github.com/1804Apr23Java/calibrate-meta/wiki/System-Stories)
 
+[Client-Side (Angular)](https://github.com/1804Apr23Java/calibrate-meta/wiki/Process-for-new-service)
+
 [Process for new service](https://github.com/1804Apr23Java/calibrate-meta/wiki/Process-for-new-service)
 
 [Environment](https://github.com/1804Apr23Java/calibrate-meta/wiki/Environment)
