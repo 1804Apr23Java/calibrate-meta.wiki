@@ -2,4 +2,4 @@
 
 ## Architecture
 
-© 2017 Revature. All rights reserved.
+© 2018 Revature. All rights reserved.
