@@ -10,21 +10,19 @@ GateWayService
 
 ## Technical Specs
 
-* angular/animations : 6.0.6
+* angular animations : 6.0.6
 
-* angular/cdk : 6.3.0
+* angular cdk : 6.3.0
 
-* angular/material : 6.3.0
+* angular material : 6.3.0
 
-* angular/platform-browser : 6.0.6
+* angular platform-browser : 6.0.6
 
-* angular/platform-browser-dynamic : 6.0.6
+* angular platform-browser-dynamic : 6.0.6
 
-* compodoc/compodoc : 1.1.3
+* compodoc : 1.1.3
 
-* ngx-prism/core : 2.0.0
-
-* types/prismjs : 1.9.0
+* ngx-prism core : 2.0.0
 
 * hammerjs : 2.0.8
 
